@@ -16,7 +16,7 @@ El dashboard permite filtrar por especie, isla y rango de masa corporal, y muest
 
 ## Dashboard publicado
 
-https://usuario-nombre-app.streamlit.app *(reemplazar por la URL que entrega Streamlit Community Cloud)*
+https://tarea4-pinguinos.streamlit.app/*
 
 ## Hallazgos principales
 
